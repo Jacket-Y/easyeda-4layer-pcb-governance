@@ -1,0 +1,20 @@
+{
+  "name": "easyeda-4layer-pcb-governance",
+  "displayName": "EasyEDA 4-Layer PCB Governance",
+  "version": "1.1.0",
+  "description": "Guided (Human-in-the-Loop) Gate 0-6 governance workflow for 4-layer PCBs in EasyEDA (嘉立创EDA): three-branch audit rules, onboarding usage guide, 4-layer geometry verifier, read-only MCP isolation, and enhanced jlcmcp server.",
+  "author": {
+    "name": "Jacket-Y",
+    "url": "https://github.com/Jacket-Y"
+  },
+  "homepage": "https://github.com/Jacket-Y/easyeda-4layer-pcb-governance",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jacket-Y/easyeda-4layer-pcb-governance"
+  },
+  "suggestedPrompts": [
+    "启动四层板引导式治理流程：先给我使用说明，再帮我初始化新板工程",
+    "对当前 EasyEDA PCB 运行只读快照、双模式 DRC、双向 G4 与五视图截图检查",
+    "用 verify_geometry_4layer.py 检查当前 PCB 快照的间距、孤孔、槽孔与隔离带"
+  ]
+}

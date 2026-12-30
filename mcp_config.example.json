@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "jlceda": {
+      "command": "node",
+      "args": [
+        "<ABS_PATH_TO_REPO>/tools/jlcmcp/dist/index.js"
+      ],
+      "env": {
+        "AUTO_SPAWN_BRIDGE": "true"
+      }
+    },
+    "jlceda-readonly": {
+      "command": "node",
+      "args": [
+        "<ABS_PATH_TO_REPO>/tools/jlcmcp/dist/index.js"
+      ],
+      "env": {
+        "AUTO_SPAWN_BRIDGE": "true",
+        "JLCEDA_READONLY": "1"
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.1",
+  "boardName": "<BOARD_NAME>",
+  "projectUuid": "",
+  "schematicUuid": "",
+  "pcbUuid": "",
+  "targetLayers": 4,
+  "stackup": "JLC04161H-7628",
+  "boardProfile": "power_flyback | sic_driver | mixed",
+  "currentGate": "Gate 0",
+  "gateStatus": {
+    "Gate 0": "PENDING",
+    "Gate 0.5": "PENDING",
+    "Gate 1": "PENDING",
+    "Gate 2A": "PENDING",
+    "Gate 2B": "PENDING",
+    "Gate 3A": "PENDING",
+    "Gate 3B": "PENDING",
+    "Gate 4": "PENDING",
+    "Gate 5": "PENDING",
+    "Gate 6": "PENDING"
+  },
+  "humanSignoffs": {
+    "Gate 0.5": "PENDING",
+    "Gate 2A": "PENDING",
+    "Gate 5": "PENDING"
+  },
+  "baseline": {
+    "compCount": 0,
+    "padCount": 0,
+    "netCount": 0,
+    "enabledCopperLayers": [1, 2, 15, 16],
+    "slotFillIds": []
+  },
+  "latestAudit": {},
+  "evidenceHashes": {},
+  "scorecardLatest": {
+    "gate": "",
+    "total": 0,
+    "breakdown": {}
+  },
+  "ecoHistory": [],
+  "openFindings": [],
+  "closedFindings": [],
+  "vetoLogs": [],
+  "lastUpdated": "",
+  "lastAgent": "",
+  "nextAction": "Capture read-only baseline snapshot via tools/pcb_audit_kit/run_eda_audit.mjs and freeze audit charter."
+}
